@@ -42,3 +42,10 @@ body.phoneaware{--ink:#163e35;--muted:#526960;--surface:#f5faf7;--accent:#226f57
 @media(prefers-reduced-motion:reduce){.pause-tick{transition:none!important}}
 
 .download-geography{margin-top:12px;color:var(--muted);font-size:.86rem;line-height:1.5}
+
+.release-update{margin-block:18px 52px;padding:clamp(20px,4vw,38px);border:1px solid var(--line);border-radius:24px;background:var(--wash)}
+.release-update h2{font-size:clamp(1.75rem,3vw,2.5rem)}
+.release-update ul{margin:16px 0;padding-inline-start:1.3em}
+.release-update li+li{margin-top:.35em}
+.release-update>p{color:var(--muted)}
+.story-copy p+p{margin-top:12px}
