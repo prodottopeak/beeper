@@ -42,3 +42,8 @@ body.phoneaware{--ink:#163e35;--muted:#526960;--surface:#f5faf7;--accent:#226f57
 @media(prefers-reduced-motion:reduce){.pause-tick{transition:none!important}}
 
 .download-geography{margin-top:12px;color:var(--muted);font-size:.86rem;line-height:1.5}
+
+.beeper .stores{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.beeper .stores .button{gap:12px;padding-inline:20px}
+.beeper .hero .actions{gap:16px 24px}
+@media(max-width:440px){.beeper .stores{gap:10px}.beeper .stores .button{padding-inline:13px;gap:6px;min-height:48px}}

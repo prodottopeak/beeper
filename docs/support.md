@@ -1,18 +1,19 @@
- # Beeper Support
+# Beeper Support
 
-  Thank you for using Beeper.
+For help with [Beeper](/beeper/), email [hello@prodottopeak.com](mailto:hello@prodottopeak.com). Include your device model, operating system version, and what happened.
 
-  If you need help, have a question, or want to report a bug, contact:
+## Why did my reminders stop?
 
-  hello@prodottopeak.com
+Check the active hours for your schedule and whether you reached your daily reminder limit. Then check the settings for your device.
 
-  ## Common Topics
+- **Android** — Allow notifications for Beeper. Check Alarms & reminders access and the sound setting for the notification channel.
+- **iPhone and iPad** — Allow notifications and sounds for Beeper. Check whether a Focus is silencing the alerts.
+- **Mac** — In System Settings, open Notifications and check Beeper’s permissions.
 
-  ### Notifications and alarms
-  Make sure notification permissions are enabled in iPhone or iPad Settings for Beeper.
+## How do I restore Premium?
 
-  ### Premium purchase restore
-  If you already purchased Beeper Premium, open the premium screen in the app and use Restore Purchases.
+Sign in with the account you used to buy Premium on the same store. Open Beeper’s Premium screen and choose Restore Purchases. If access is still missing, tell us whether you purchased through Google Play or the App Store.
 
-  ### App feedback
-  If something is not working as expected, please include your device model, iOS version, and a short description of the issue.
+## How do I start a repeating timer?
+
+Follow the [20-minute study break guide](/beeper/study-breaks/) or choose a different interval to fit your routine.
